@@ -1,0 +1,1 @@
+# kamijoshin.github.io
